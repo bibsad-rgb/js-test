@@ -1,0 +1,29 @@
+p {
+    color: red;
+}
+h1 {
+    color: red;
+}
+.myDiv {
+    display: flex;
+    flex-direction: column;
+}
+.username {
+    width: 100px;
+    height: 100px;
+}
+.age {
+    width: 100px;
+    height: 100px;
+}
+.school {
+    width: 100px;
+    height: 100px;
+}
+.home {
+    width: 100px;
+    height: 100px;
+}
+.submit { 
+    gap: 10px;
+}
